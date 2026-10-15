@@ -1,15 +1,19 @@
 <div align="center">
 
 # Project Hestia
-### Self-hosted media automation and delivery
-
-Requests, library automation, quality policy, enrichment and playback in one Docker Compose platform.
+### Self-hosted Media Automation · Library Policy · Delivery
 
 [![Repository validation](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml/badge.svg)](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml)
-![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/Jellyfin-Media-00A4DC?logo=jellyfin&logoColor=white)
+![platform: Docker Compose](https://img.shields.io/badge/platform-Docker%20Compose-2563eb?style=flat-square)
+![media: Jellyfin](https://img.shields.io/badge/media-Jellyfin-22d3ee?style=flat-square)
+
+[Architecture](docs/ARCHITECTURE.md) · [License](LICENSE)
 
 </div>
+
+[Engineering highlights](#engineering-highlights) · [Architecture](#architecture) · [Deploy and validate](#deploy-and-validate) · [Documentation](#documentation) · [Status and scope](#status-and-scope)
+
+---
 
 Hestia is the media-services layer of the COC homelab, hosted on Atlas v1.
 This repository publishes its portable infrastructure definition and sanitized
