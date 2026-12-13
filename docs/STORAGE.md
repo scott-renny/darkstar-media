@@ -1,4 +1,4 @@
-# Hestia Storage Architecture
+# DARKSTAR-MEDIA Storage Architecture
 
 ## Configuration
 
@@ -73,3 +73,5 @@ the shared mount alone does not guarantee them. Verify imports on the actual sto
 Jellyfin sees `/media`, not `/data/media`, so integrations must account for that path
 difference. Confirm filesystem mounts before starting containers to avoid writing
 into an empty mountpoint on the host root filesystem.
+
+Existing HESTIA variables and paths are intentionally retained. Target storage sizing and recovery requirements remain subject to DARKSTAR-HOST-01 commissioning and the disaster recovery plan.
