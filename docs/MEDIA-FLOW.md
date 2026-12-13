@@ -1,4 +1,4 @@
-# Hestia Media Flow
+# DARKSTAR-MEDIA Media Flow
 
 ## Movie Pipeline
 
@@ -103,3 +103,5 @@ Jellyfin remains the source of truth for:
 
 Future frontends should consume this state rather than maintaining an
 independent playback-state database.
+
+The custom viewing application is under development. Reusing Jellyfin playback state is the documented design direction, not a claim of implemented integration. Authorized live TV and EPG workflows require separate validation.
