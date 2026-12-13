@@ -1,6 +1,6 @@
-# Hestia Roadmap
+# DARKSTAR-MEDIA Roadmap
 
-Hestia follows the COC completion-first model:
+DARKSTAR-MEDIA follows the completion-first model:
 
     NOW -> NEXT -> LATER -> REJECT
 
@@ -31,7 +31,7 @@ Operational improvements:
 - validate recommendation views in Jellyfin
 - use Vanguarr decision dry-runs before any automatic requests
 - integrate Unpackerr
-- integrate Cleanuparr conservatively
+- reconcile existing Cleanuparr deployment with portable source; do not assume configuration parity
 - add n8n health monitoring
 - add useful failure notifications
 - improve household account experience
@@ -42,11 +42,13 @@ Operational improvements:
 
 Infrastructure evolution:
 
-- migrate Hestia to Atlas v2
-- use Intel Quick Sync acceleration
+- migrate to DARKSTAR-HOST-01 after recovery and target acceptance
+- validate hardware acceleration against the actual target GPU
+- validate Jellyfin playback on all household TVs
+- evaluate authorized IPTV and EPG integration
 - evaluate one controlled media optimization platform
 - evaluate Jellyfin-aware library lifecycle management
-- integrate Hestia with Oberon TV
+- assess future household integrations only when required
 - expand dashboards and telemetry
 - automate safe repository synchronization
 
