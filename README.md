@@ -3,7 +3,7 @@
 # DARKSTAR-MEDIA
 ### Self-hosted Media Automation · Library Policy · Delivery
 
-[![Repository validation](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml/badge.svg)](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml)
+[![Repository validation](https://github.com/scott-renny/darkstar-media/actions/workflows/validate.yml/badge.svg)](https://github.com/scott-renny/darkstar-media/actions/workflows/validate.yml)
 ![platform: Docker Compose](https://img.shields.io/badge/platform-Docker%20Compose-2563eb?style=flat-square)
 ![media: Jellyfin](https://img.shields.io/badge/media-Jellyfin-22d3ee?style=flat-square)
 
@@ -28,6 +28,10 @@ deployment. Cloning the repository does not reproduce that application state.
 - Recyclarr stores selected custom-format policy in Git and resolves API keys outside Git.
 - Host paths and numeric identities are configured through an environment file.
 - Validation checks repository hygiene, credentials, private addresses and Compose syntax.
+
+## Custom media application — in development
+
+A custom household media viewing application is already under development alongside DARKSTAR-MEDIA. Its intended purpose is to provide a unified viewing experience for movies, television series and TV services, including planned authorized IPTV and programme-guide integration. The application is a separate client-development effort, not an additional deployed service in this Compose definition. Playback integration, supported devices, authentication and release readiness remain subject to implementation and validation.
 
 ## Architecture
 
@@ -81,8 +85,8 @@ requires `/dev/dri` for Jellyfin and Trailarr; hardware acceleration also needs
 application-side setup. Follow the [deployment guide](docs/DEPLOYMENT.md) before starting.
 
 ```bash
-git clone https://github.com/scott-renny/project-hestia.git
-cd project-hestia
+git clone https://github.com/scott-renny/darkstar-media.git
+cd darkstar-media
 ./scripts/validate-repo.sh
 ```
 
