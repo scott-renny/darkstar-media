@@ -119,3 +119,7 @@ Most images use mutable `latest` tags; deployments are not fully version-reprodu
 The project demonstrates container orchestration, filesystem and permission design,
 API integration, configuration management, operational documentation and CI guardrails.
 No benchmark or availability claims are made. Repository source is licensed under MIT; upstream applications retain their own licenses.
+
+## December 13, 2026 repository review
+
+All 19 publication files were screened for common credential signatures and relative file links; no matches or missing targets were detected in that scoped review. The Compose definition and runtime identifiers were preserved. Open assurance items: Docker-aware firewall exposure, protected application-state recovery, deployed image digests, service readiness, production/source reconciliation and target GPU compatibility. Custom client development and authorized IPTV/EPG acceptance remain separate. No live changes or new runtime tests were performed. Historical Git contents and upstream vulnerabilities/licenses were not comprehensively assessed.
