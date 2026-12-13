@@ -1,7 +1,6 @@
-# Hestia architecture
+# DARKSTAR-MEDIA architecture
 
-Hestia is a logical media platform hosted on Atlas v1. Atlas v2 migration is a
-future deployment change, not a second implementation in this repository.
+DARKSTAR-MEDIA is the logical media platform formerly named Project Hestia. Atlas v1 remains the legacy host; DARKSTAR-HOST-01 is the planned successor. Existing runtime names remain unchanged.
 
 ## Service relationships
 
