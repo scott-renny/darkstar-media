@@ -1,4 +1,4 @@
-# Hestia Security
+# DARKSTAR-MEDIA Security
 
 ## Repository Boundary
 
@@ -45,7 +45,7 @@ Publishing a Docker port does not mean that the service should be
 directly exposed to the public Internet.
 
 Remote-access and reverse-proxy controls are part of the wider Atlas
-and COC infrastructure rather than the portable Hestia definition.
+and DARKSTAR infrastructure rather than the portable Hestia definition.
 
 ## Secret Handling
 
@@ -95,3 +95,5 @@ If credentials enter Git, revoke/rotate them first, assess logs and access, then
 coordinate history cleanup where needed. Deleting the latest file does not revoke
 the credential or remove earlier copies. CI runs with read-only repository permissions
 and no deployment secrets; it does not deploy the stack.
+
+New infrastructure selections must be free and open source unless explicitly approved otherwise. Verify upstream licenses independently. Restrict media acquisition and IPTV use to authorized content and sources.
