@@ -1,4 +1,4 @@
-# Hestia Operations
+# DARKSTAR-MEDIA Operations
 
 ## Production and Repository Separation
 
@@ -91,8 +91,7 @@ Check container status, logs, API connectivity and a request/import/playback sam
 Database migrations can prevent returning safely to an older image; assess this
 before upgrades. Avoid `down -v` during routine operations.
 
-Backup and restore are outside the current Hestia scope. No recovery capability is
-claimed by this repository.
+Independent recovery planning belongs to DARKSTAR-GRC. Before migration, verify protected application-state backups and restoration; no current recovery acceptance is claimed by this repository.
 
 ## Host migration
 
@@ -101,3 +100,5 @@ set the new storage roots, rediscover GPU groups and validate the new environmen
 Start on the target, verify the complete workflow and update external access controls.
 Retain the old host/state for rollback until verification completes. Avoid running
 both hosts against the same writable application state.
+
+The repository rebrand does not change existing runtime paths or names. Confirm actual deployed services, versions and configuration before migrating to DARKSTAR-HOST-01. Preserve the existing host until target playback, requests, imports and recovery are accepted.
