@@ -52,3 +52,7 @@ Trailarr both map `/dev/dri`; Jellyfin adds host video/render group IDs. Hardwar
 ownership and application acceleration settings require checks on the new host.
 Preserve runtime state and consistent container paths during migration. Image tags
 are mostly mutable, so record deployed image digests before an upgrade or move.
+
+## Custom viewing application
+
+A custom media client is under development for household movie, series and TV viewing. Treat it as a separate presentation/client layer over the media services, with integration boundaries to be validated. It is not a deployed component of the current Compose topology. Existing playback paths remain supported during development.
