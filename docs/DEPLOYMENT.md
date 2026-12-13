@@ -1,8 +1,8 @@
-# Hestia Deployment
+# DARKSTAR-MEDIA Deployment
 
 ## Requirements
 
-Hestia requires:
+DARKSTAR-MEDIA requires:
 
 - Linux
 - Docker Engine
@@ -126,3 +126,5 @@ do not confirm API credentials, permissions, GPU access or application health.
 The existing production Compose directory is separate from the repository.
 Do not run a second stack against its fixed container names. Review and promote
 repository changes into the existing deployment using [OPERATIONS.md](OPERATIONS.md).
+
+The existing HESTIA environment variables and quality profile names are intentional compatibility identifiers. Verify firewall restrictions and mounted storage before starting services on a new host.
