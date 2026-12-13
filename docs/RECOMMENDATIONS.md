@@ -1,4 +1,4 @@
-# Hestia Recommendation Architecture
+# DARKSTAR-MEDIA Recommendation Architecture
 
 ## Purpose
 
@@ -83,6 +83,4 @@ Jellyfin's native similarity features.
 
 ## Future Frontends
 
-Oberon TV should eventually consume the established Hestia/Jellyfin
-recommendation and playback ecosystem rather than creating a separate
-recommendation database.
+The custom viewing application under development should evaluate reuse of the established Jellyfin recommendation and playback ecosystem rather than creating a duplicate recommendation database. No client integration or recommendation quality is claimed as verified.
