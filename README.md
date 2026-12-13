@@ -1,13 +1,13 @@
 <div align="center">
 
-# Project Hestia
+# DARKSTAR-MEDIA
 ### Self-hosted Media Automation · Library Policy · Delivery
 
 [![Repository validation](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml/badge.svg)](https://github.com/scott-renny/project-hestia/actions/workflows/validate.yml)
 ![platform: Docker Compose](https://img.shields.io/badge/platform-Docker%20Compose-2563eb?style=flat-square)
 ![media: Jellyfin](https://img.shields.io/badge/media-Jellyfin-22d3ee?style=flat-square)
 
-[Architecture](docs/ARCHITECTURE.md) · [License](LICENSE)
+[Architecture](docs/ARCHITECTURE.md) · [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [License](LICENSE)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ---
 
-Hestia is the media-services layer of the COC homelab, hosted on Atlas v1.
+DARKSTAR-MEDIA (formerly Project Hestia) is the household media service domain of DARKSTAR SYSTEMS. The legacy deployment remains on Atlas v1; migration to DARKSTAR-HOST-01 is planned. Existing Hestia runtime identifiers are retained.
 This repository publishes its portable infrastructure definition and sanitized
 Recyclarr policy. Accounts, API integrations, databases and media remain in the
 deployment. Cloning the repository does not reproduce that application state.
@@ -109,9 +109,9 @@ The existing project documentation reports an operational Atlas v1 deployment.
 This v1.0 polish pass validates repository configuration, not live service health.
 Recommendation quality remains unevaluated pending sufficient genuine viewing history.
 Reverse proxy, TLS, remote access and monitoring are outside this Compose stack.
-Backup and restore are outside the current project scope.
+Independent backup and recovery are governed by the DARKSTAR-GRC disaster recovery plan; no current restore acceptance is claimed. IPTV and EPG integration are planned, not deployed by this definition.
 Most images use mutable `latest` tags; deployments are not fully version-reproducible.
 
 The project demonstrates container orchestration, filesystem and permission design,
 API integration, configuration management, operational documentation and CI guardrails.
-No benchmark or availability claims are made. No license has been selected.
+No benchmark or availability claims are made. Repository source is licensed under MIT; upstream applications retain their own licenses.
