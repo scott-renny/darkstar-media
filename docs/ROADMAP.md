@@ -23,6 +23,10 @@ Maintain and document the working platform:
 Continue accumulating genuine Jellyfin viewing history before judging
 Vanguarr personalization.
 
+## Parallel development — custom media application
+
+Development of a custom viewing application is already underway. The intended scope is movies, television series and TV services through a unified household viewing experience. Validate playback integration, authentication, device compatibility and authorized IPTV/EPG support before claiming operational acceptance. Retain existing working playback clients during development.
+
 ## NEXT
 
 Operational improvements:
