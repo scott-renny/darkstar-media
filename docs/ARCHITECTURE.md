@@ -1,6 +1,6 @@
 # DARKSTAR-MEDIA architecture
 
-DARKSTAR-MEDIA is the logical media platform formerly named Project Hestia. Atlas v1 remains the legacy host; DARKSTAR-HOST-01 is the planned successor. Existing runtime names remain unchanged.
+DARKSTAR-MEDIA is the logical media platform formerly named Project Hestia. Atlas v1 remains the legacy host; DARKSTAR-HOST-01 is the planned consolidated shared homelab services and SOC/security host; media is one workload domain. Existing runtime names remain unchanged.
 
 ## Service relationships
 

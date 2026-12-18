@@ -15,7 +15,7 @@
 
 ---
 
-DARKSTAR-MEDIA (formerly Project Hestia) is the household media service domain of DARKSTAR SYSTEMS. The legacy deployment remains on Atlas v1; migration to DARKSTAR-HOST-01 is planned. Existing Hestia runtime identifiers are retained.
+DARKSTAR-MEDIA (formerly Project Hestia) is the household media service domain of DARKSTAR SYSTEMS. The legacy deployment remains on Atlas v1; migration to DARKSTAR-HOST-01 is planned. Media is one domain of the [consolidated homelab and SOC/security host](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md). Existing Hestia runtime identifiers are retained.
 This repository publishes its portable infrastructure definition and sanitized
 Recyclarr policy. Accounts, API integrations, databases and media remain in the
 deployment. Cloning the repository does not reproduce that application state.

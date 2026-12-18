@@ -36,7 +36,7 @@ Operational improvements:
 - use Vanguarr decision dry-runs before any automatic requests
 - integrate Unpackerr
 - reconcile existing Cleanuparr deployment with portable source; do not assume configuration parity
-- add n8n health monitoring
+- evaluate approved health monitoring through AUTO-01 (Kestra Core OSS recommended); no new n8n workflows
 - add useful failure notifications
 - improve household account experience
 - maintain repository validation CI
