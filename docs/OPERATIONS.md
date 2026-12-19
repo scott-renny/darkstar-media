@@ -102,3 +102,7 @@ Retain the old host/state for rollback until verification completes. Avoid runni
 both hosts against the same writable application state.
 
 The repository rebrand does not change existing runtime paths or names. Confirm actual deployed services, versions and configuration before migrating to DARKSTAR-HOST-01. Preserve the existing host until target playback, requests, imports and recovery are accepted.
+
+## December 19 incident lessons
+
+For a storage-triggered outage, check the mount identity, kernel errors and guard before restarting Docker. Quiesce scheduled readers and writers before normal unmount; assess hardware and filesystem offline, obtain approval before filesystem repair or deletion, verify the filesystem and mount guard, then restore containers and scheduled services. Never bypass the mount guard to make failed services start. Confirm hardlink counts across source and library before estimating reclaimable space; unmonitor the intended series and remove only approved files, then refresh the library and verify space. Preserve unrelated items. The December 19 read-only download audit recovered without script changes. See [scoped evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md); backup/restore and full application acceptance remain separate.

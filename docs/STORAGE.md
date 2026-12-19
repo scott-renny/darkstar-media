@@ -75,3 +75,11 @@ difference. Confirm filesystem mounts before starting containers to avoid writin
 into an empty mountpoint on the host root filesystem.
 
 Existing HESTIA variables and paths are intentionally retained. Target storage sizing and recovery requirements remain subject to DARKSTAR-HOST-01 commissioning and the disaster recovery plan.
+
+## December 19 recovery evidence
+
+- Correct media volume UUID verified after USB re-enumeration; stale mount removed normally, journal replayed and allocation counters repaired offline. The final read-only check completed five passes with exit code 0; existing fstab and mount guard preserved.
+- A single owner-approved replaceable series was unmonitored; seven residual download directories and the library's 161 multiply-linked files were reconciled before deletion. Individual sizes double-counted shared blocks. Joint `du` measurement estimated ~214 GiB; actual free space increased ~213 GiB after both paths were removed.
+- 300 GiB available, 92% utilized after cleanup. This is scoped capacity and consistency evidence, not a full file-integrity or backup restore test. Preserve the guard; unresolved USB reliability and high utilization remain risks.
+
+[Incident record](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
