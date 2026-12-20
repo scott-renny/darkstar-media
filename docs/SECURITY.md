@@ -97,3 +97,7 @@ the credential or remove earlier copies. CI runs with read-only repository permi
 and no deployment secrets; it does not deploy the stack.
 
 New infrastructure selections must be free and open source unless explicitly approved otherwise. Verify upstream licenses independently. Restrict media acquisition and IPTV use to authorized content and sources.
+
+## Firewall change control
+
+The December 20 Atlas change replaced sequential chain updates with validated per-family transactions, retaining the existing policy, startup hooks and unrelated Docker rules. Test candidate equivalence, unrelated-rule preservation, idempotence, missing-jump restoration, invalid transaction rejection and targeted rollback in isolation before production use. Preserve active remote recovery and avoid blanket firewall restores over dynamic state. Production remains in scope until successor acceptance; keep host-specific rules private. [Evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-monitoring-firewall-2026-12-20.md).
