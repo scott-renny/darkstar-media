@@ -83,3 +83,9 @@ Existing HESTIA variables and paths are intentionally retained. Target storage s
 - 300 GiB available, 92% utilized after cleanup. This is scoped capacity and consistency evidence, not a full file-integrity or backup restore test. Preserve the guard; unresolved USB reliability and high utilization remain risks.
 
 [Incident record](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
+
+## December 24 interim capacity checkpoint
+
+December 24 interim storage optimization: 1,042.916 GiB (1.019 TiB) comparable net logical media reduction after counted additions; external volume utilization 92% → 63% (rounded df, ~300 GiB → 1.4 TiB available). Six of eight series and all 450 original oversized movie candidates accounted for; 37 episode mappings pending. Zero failed systemd units at checkpoint. Independent recovery, playback and final capacity reconciliation remain open.
+
+Use inode-deduplicated logical accounting separately from filesystem allocation. Preserve review manifests and exclude unverified replacements from savings. Owner-authorized permanent original-file removal means no original-file rollback exists; independent application-state recovery and representative playback remain unverified. The earlier 20 TB HOST-01 candidate will be reassessed before acquisition; no final disk size selected. [Sanitized engineering evidence](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-storage-optimization-2026-12-24.md).
